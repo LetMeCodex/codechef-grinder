@@ -1,5 +1,5 @@
 {
-  "total_solved": 1105,
+  "total_solved": 1107,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1105,7 +1105,9 @@
     "DISABLEDKING",
     "TRACE",
     "SPELLBOB",
-    "POINTT"
+    "POINTT",
+    "MOBKUN",
+    "DIVBYI"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8888,6 +8890,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-28 13:44:29"
+    },
+    {
+      "code": "MOBKUN",
+      "name": "Just Like Mob!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-28 17:27:09"
+    },
+    {
+      "code": "DIVBYI",
+      "name": "Divisible by i ",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-28 17:31:54"
     }
   ]
 }
