@@ -1,5 +1,5 @@
 {
-  "total_solved": 1110,
+  "total_solved": 1112,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1110,7 +1110,9 @@
     "DIVBYI",
     "WEEDING",
     "EQSARRAY",
-    "XORMAX"
+    "XORMAX",
+    "SWAPCW",
+    "ALARMM"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8929,6 +8931,20 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-11-28 21:41:40"
+    },
+    {
+      "code": "SWAPCW",
+      "name": "Swapping Chefs Way",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-28 22:58:49"
+    },
+    {
+      "code": "ALARMM",
+      "name": "Alarmmm",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-28 23:01:46"
     }
   ]
 }
