@@ -1,5 +1,5 @@
 {
-  "total_solved": 1107,
+  "total_solved": 1110,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1107,7 +1107,10 @@
     "SPELLBOB",
     "POINTT",
     "MOBKUN",
-    "DIVBYI"
+    "DIVBYI",
+    "WEEDING",
+    "EQSARRAY",
+    "XORMAX"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1156,7 +1159,8 @@
     "RYCARDS",
     "SPLITIT",
     "PARTSCORE",
-    "DPF"
+    "DPF",
+    "ADDTWOLL"
   ],
   "history": [
     {
@@ -8904,6 +8908,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-11-28 17:31:54"
+    },
+    {
+      "code": "WEEDING",
+      "name": "Weeding",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-28 21:26:51"
+    },
+    {
+      "code": "EQSARRAY",
+      "name": "Nahaane Jaa",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-11-28 21:33:41"
+    },
+    {
+      "code": "XORMAX",
+      "name": "Maximise XOR",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-11-28 21:41:40"
     }
   ]
 }
