@@ -1,5 +1,5 @@
 {
-  "total_solved": 1121,
+  "total_solved": 1123,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1121,7 +1121,9 @@
     "EQEXCH",
     "UNLOCKSAFE",
     "CHFPARTY",
-    "SLOWSTART"
+    "SLOWSTART",
+    "CHEFCBA",
+    "WAIT1"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9018,6 +9020,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 17:47:25"
+    },
+    {
+      "code": "CHEFCBA",
+      "name": "Chef and Proportion",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 21:29:29"
+    },
+    {
+      "code": "WAIT1",
+      "name": "Waiting (Easy)",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 21:31:43"
     }
   ]
 }
