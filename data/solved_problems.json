@@ -1,5 +1,5 @@
 {
-  "total_solved": 1123,
+  "total_solved": 1125,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1123,7 +1123,9 @@
     "CHFPARTY",
     "SLOWSTART",
     "CHEFCBA",
-    "WAIT1"
+    "WAIT1",
+    "CBARG",
+    "LMP2"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9034,6 +9036,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 21:31:43"
+    },
+    {
+      "code": "CBARG",
+      "name": "Chef and Memory Limit",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 23:22:15"
+    },
+    {
+      "code": "LMP2",
+      "name": "Odd String",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 23:24:29"
     }
   ]
 }
