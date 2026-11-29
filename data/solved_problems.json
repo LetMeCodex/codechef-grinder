@@ -1,5 +1,5 @@
 {
-  "total_solved": 1116,
+  "total_solved": 1121,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1116,7 +1116,12 @@
     "DISTCODE",
     "TESTTGT",
     "FIVECOIN",
-    "BDISC"
+    "BDISC",
+    "AXNODR",
+    "EQEXCH",
+    "UNLOCKSAFE",
+    "CHFPARTY",
+    "SLOWSTART"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -8978,6 +8983,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 13:58:45"
+    },
+    {
+      "code": "AXNODR",
+      "name": "Dazzling AXNODR Challenge ",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 17:32:46"
+    },
+    {
+      "code": "EQEXCH",
+      "name": "Equivalent Exchange",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 17:36:26"
+    },
+    {
+      "code": "UNLOCKSAFE",
+      "name": "Unlock The Safe",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 17:42:04"
+    },
+    {
+      "code": "CHFPARTY",
+      "name": "Chef and Party",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-29 17:45:14"
+    },
+    {
+      "code": "SLOWSTART",
+      "name": "Slow Start",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-29 17:47:25"
     }
   ]
 }
