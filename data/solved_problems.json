@@ -1,5 +1,5 @@
 {
-  "total_solved": 1125,
+  "total_solved": 1130,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1125,7 +1125,12 @@
     "CHEFCBA",
     "WAIT1",
     "CBARG",
-    "LMP2"
+    "LMP2",
+    "CHEFCHR",
+    "DIVBYK",
+    "FALLPR",
+    "MD_RIEV",
+    "AMBIDEXTROUS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9050,6 +9055,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-29 23:24:29"
+    },
+    {
+      "code": "CHEFCHR",
+      "name": "Chef And His Characters",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 16:12:35"
+    },
+    {
+      "code": "DIVBYK",
+      "name": "Divisible by K",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 16:15:31"
+    },
+    {
+      "code": "FALLPR",
+      "name": "Fall Prevention",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-11-30 16:19:49"
+    },
+    {
+      "code": "MD_RIEV",
+      "name": "Palindromic Prime Numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 16:21:39"
+    },
+    {
+      "code": "AMBIDEXTROUS",
+      "name": "I Can Use Both Hands!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 16:23:26"
     }
   ]
 }
