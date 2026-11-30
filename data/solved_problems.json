@@ -1,5 +1,5 @@
 {
-  "total_solved": 1130,
+  "total_solved": 1132,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1130,7 +1130,9 @@
     "DIVBYK",
     "FALLPR",
     "MD_RIEV",
-    "AMBIDEXTROUS"
+    "AMBIDEXTROUS",
+    "TEMPBAL",
+    "FIZZBUZZ2304"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9090,6 +9092,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-11-30 16:23:26"
+    },
+    {
+      "code": "TEMPBAL",
+      "name": "Temperature Balance",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 22:12:07"
+    },
+    {
+      "code": "FIZZBUZZ2304",
+      "name": "Playing with OR",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-11-30 22:14:35"
     }
   ]
 }
