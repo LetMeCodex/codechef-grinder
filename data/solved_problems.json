@@ -1,5 +1,5 @@
 {
-  "total_solved": 1140,
+  "total_solved": 1143,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1140,7 +1140,10 @@
     "HIDIF",
     "SAMESTR",
     "CHCHCL",
-    "BEGGASOL"
+    "BEGGASOL",
+    "ARREQU",
+    "POOK",
+    "L56GAME"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9171,6 +9174,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-01 08:14:38"
+    },
+    {
+      "code": "ARREQU",
+      "name": "Array Equality",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:10:34"
+    },
+    {
+      "code": "POOK",
+      "name": "Game of Pooks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:12:34"
+    },
+    {
+      "code": "L56GAME",
+      "name": "Chef and Game with Sequence",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-01 23:15:06"
     }
   ]
 }
