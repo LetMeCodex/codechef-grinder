@@ -1,5 +1,5 @@
 {
-  "total_solved": 1148,
+  "total_solved": 1152,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1148,7 +1148,11 @@
     "NAS_2523",
     "CUTBOARD",
     "MINFD",
-    "SUM0"
+    "SUM0",
+    "NODDSM",
+    "CYCYC",
+    "CAESAR",
+    "CLLCM"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9237,6 +9241,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-02 12:01:56"
+    },
+    {
+      "code": "NODDSM",
+      "name": "No Odd Sum",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-02 14:38:49"
+    },
+    {
+      "code": "CYCYC",
+      "name": "Comfortable Seating",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-02 14:41:51"
+    },
+    {
+      "code": "CAESAR",
+      "name": "Caesar Cipher",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-02 14:42:52"
+    },
+    {
+      "code": "CLLCM",
+      "name": "Chef vs Doof",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-02 14:44:25"
     }
   ]
 }
