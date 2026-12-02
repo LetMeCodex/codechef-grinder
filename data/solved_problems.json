@@ -1,5 +1,5 @@
 {
-  "total_solved": 1146,
+  "total_solved": 1148,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1146,7 +1146,9 @@
     "L56GAME",
     "SRTO3",
     "NAS_2523",
-    "CUTBOARD"
+    "CUTBOARD",
+    "MINFD",
+    "SUM0"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9221,6 +9223,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-02 06:45:04"
+    },
+    {
+      "code": "MINFD",
+      "name": "Chef and Fixed Deposits",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-02 12:00:24"
+    },
+    {
+      "code": "SUM0",
+      "name": "Sum to 0",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-02 12:01:56"
     }
   ]
 }
