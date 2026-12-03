@@ -1,5 +1,5 @@
 {
-  "total_solved": 1157,
+  "total_solved": 1162,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1157,7 +1157,12 @@
     "POSAND",
     "JUMPCOST",
     "CHEF1010",
-    "COOK82A"
+    "COOK82A",
+    "S01E01",
+    "SUMREDUCTION",
+    "EVEQODD",
+    "GRDJUMP",
+    "GIFTSRC"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9309,6 +9314,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 04:26:05"
+    },
+    {
+      "code": "S01E01",
+      "name": "The One Where It All Began",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:05:02"
+    },
+    {
+      "code": "SUMREDUCTION",
+      "name": "Sum Reduction",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:06:59"
+    },
+    {
+      "code": "EVEQODD",
+      "name": "Even Equal Odd",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:08:50"
+    },
+    {
+      "code": "GRDJUMP",
+      "name": "Grid Jump",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:09:48"
+    },
+    {
+      "code": "GIFTSRC",
+      "name": "Find Your Gift",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 11:11:48"
     }
   ]
 }
