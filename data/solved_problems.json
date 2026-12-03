@@ -1,5 +1,5 @@
 {
-  "total_solved": 1152,
+  "total_solved": 1157,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1152,7 +1152,12 @@
     "NODDSM",
     "CYCYC",
     "CAESAR",
-    "CLLCM"
+    "CLLCM",
+    "APLUSB",
+    "POSAND",
+    "JUMPCOST",
+    "CHEF1010",
+    "COOK82A"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9269,6 +9274,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-02 14:44:25"
+    },
+    {
+      "code": "APLUSB",
+      "name": "A PLUS B Remastered",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:18:52"
+    },
+    {
+      "code": "POSAND",
+      "name": "Positive AND",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-03 04:21:10"
+    },
+    {
+      "code": "JUMPCOST",
+      "name": "Jumping Cost",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:22:56"
+    },
+    {
+      "code": "CHEF1010",
+      "name": "Chef Loves 1010",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:24:13"
+    },
+    {
+      "code": "COOK82A",
+      "name": "La Liga",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 04:26:05"
     }
   ]
 }
