@@ -1,5 +1,5 @@
 {
-  "total_solved": 1165,
+  "total_solved": 1167,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1165,7 +1165,9 @@
     "GIFTSRC",
     "THREEAPFREE",
     "BOWLERS",
-    "BESTBATS"
+    "BESTBATS",
+    "MXMODSUM",
+    "GLADFIGHT"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9373,6 +9375,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-03 16:10:37"
+    },
+    {
+      "code": "MXMODSUM",
+      "name": "Maximum Pairwise Modular Sum",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 19:05:16"
+    },
+    {
+      "code": "GLADFIGHT",
+      "name": "Gladiator Fighting",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-03 19:06:37"
     }
   ]
 }
