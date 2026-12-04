@@ -1,5 +1,5 @@
 {
-  "total_solved": 1173,
+  "total_solved": 1176,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1173,7 +1173,10 @@
     "HEIGHTS",
     "MAXEQEASY",
     "CHEFROUT",
-    "SEGM01"
+    "SEGM01",
+    "LEBOMBS",
+    "KDELI",
+    "WEPCH"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9438,6 +9441,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 17:54:12"
+    },
+    {
+      "code": "LEBOMBS",
+      "name": "Little Elephant and Bombs",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 21:41:33"
+    },
+    {
+      "code": "KDELI",
+      "name": "Maximum Deliciousness",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 21:43:36"
+    },
+    {
+      "code": "WEPCH",
+      "name": "Weapon Choice",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 21:45:28"
     }
   ]
 }
