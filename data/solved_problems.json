@@ -1,5 +1,5 @@
 {
-  "total_solved": 1169,
+  "total_solved": 1173,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1169,7 +1169,11 @@
     "MXMODSUM",
     "GLADFIGHT",
     "NITIKA",
-    "EVENDIFF"
+    "EVENDIFF",
+    "HEIGHTS",
+    "MAXEQEASY",
+    "CHEFROUT",
+    "SEGM01"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9406,6 +9410,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 05:36:58"
+    },
+    {
+      "code": "HEIGHTS",
+      "name": "Similar Heights",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:48:18"
+    },
+    {
+      "code": "MAXEQEASY",
+      "name": "Equal Pairs (Easy)",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:50:40"
+    },
+    {
+      "code": "CHEFROUT",
+      "name": "Chef and his daily routine",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:52:21"
+    },
+    {
+      "code": "SEGM01",
+      "name": "Bear and Segment 01",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-04 17:54:12"
     }
   ]
 }
