@@ -1,5 +1,5 @@
 {
-  "total_solved": 1176,
+  "total_solved": 1177,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1176,7 +1176,8 @@
     "SEGM01",
     "LEBOMBS",
     "KDELI",
-    "WEPCH"
+    "WEPCH",
+    "CHFMOT18"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1231,7 +1232,8 @@
     "NUKES",
     "XORPAL",
     "DRAFTPICK",
-    "GRIDMEX"
+    "GRIDMEX",
+    "WATERMOVE"
   ],
   "history": [
     {
@@ -9462,6 +9464,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-04 21:45:28"
+    },
+    {
+      "code": "CHFMOT18",
+      "name": "Chef and Demonetisation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 00:16:26"
     }
   ]
 }
