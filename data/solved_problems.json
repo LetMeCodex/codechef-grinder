@@ -1,5 +1,5 @@
 {
-  "total_solved": 1177,
+  "total_solved": 1181,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1177,7 +1177,11 @@
     "LEBOMBS",
     "KDELI",
     "WEPCH",
-    "CHFMOT18"
+    "CHFMOT18",
+    "SPCANDY",
+    "PASS",
+    "P4169",
+    "CYBV"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9471,6 +9475,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 00:16:26"
+    },
+    {
+      "code": "SPCANDY",
+      "name": "Splitting Candies",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:44:58"
+    },
+    {
+      "code": "PASS",
+      "name": "Pass ",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:46:50"
+    },
+    {
+      "code": "P4169",
+      "name": "Hamming equivalent",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:48:44"
+    },
+    {
+      "code": "CYBV",
+      "name": "The Begining Era Of Cyberverse",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 13:50:38"
     }
   ]
 }
