@@ -1,5 +1,5 @@
 {
-  "total_solved": 1183,
+  "total_solved": 1185,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1183,7 +1183,9 @@
     "P4169",
     "CYBV",
     "NO3EQUAL",
-    "PER_MED"
+    "PER_MED",
+    "PAIRPAIN",
+    "EATTWICE"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9521,6 +9523,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-05 17:53:39"
+    },
+    {
+      "code": "PAIRPAIN",
+      "name": "Pair Pain",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 21:33:19"
+    },
+    {
+      "code": "EATTWICE",
+      "name": "Eat Twice",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-05 21:35:10"
     }
   ]
 }
