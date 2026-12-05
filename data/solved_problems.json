@@ -1,5 +1,5 @@
 {
-  "total_solved": 1185,
+  "total_solved": 1188,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1185,7 +1185,10 @@
     "NO3EQUAL",
     "PER_MED",
     "PAIRPAIN",
-    "EATTWICE"
+    "EATTWICE",
+    "ABC7",
+    "EGRANDR",
+    "BITOBYT"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1243,7 +1246,8 @@
     "GRIDMEX",
     "WATERMOVE",
     "PREP68",
-    "GAMEOFPILES1"
+    "GAMEOFPILES1",
+    "CHOCGM"
   ],
   "history": [
     {
@@ -9537,6 +9541,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-05 21:35:10"
+    },
+    {
+      "code": "ABC7",
+      "name": "AB or C",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 23:29:19"
+    },
+    {
+      "code": "EGRANDR",
+      "name": "Andrash and Stipendium",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-05 23:31:16"
+    },
+    {
+      "code": "BITOBYT",
+      "name": "Byte to Bit",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-05 23:35:34"
     }
   ]
 }
