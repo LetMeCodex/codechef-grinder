@@ -1,5 +1,5 @@
 {
-  "total_solved": 1191,
+  "total_solved": 1193,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1191,7 +1191,9 @@
     "BITOBYT",
     "DEVARRAY",
     "DCE05",
-    "CUREX"
+    "CUREX",
+    "TYPING",
+    "GENIUS"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9588,6 +9590,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 14:02:51"
+    },
+    {
+      "code": "TYPING",
+      "name": "Chef and Typing",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 17:43:32"
+    },
+    {
+      "code": "GENIUS",
+      "name": "Exact Marks",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-06 17:45:42"
     }
   ]
 }
