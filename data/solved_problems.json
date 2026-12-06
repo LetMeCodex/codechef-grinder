@@ -1,5 +1,5 @@
 {
-  "total_solved": 1196,
+  "total_solved": 1198,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1196,7 +1196,9 @@
     "GENIUS",
     "CHASE7",
     "DAILY",
-    "UPDWPAL"
+    "UPDWPAL",
+    "CV",
+    "LEXOPAL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1257,7 +1259,8 @@
     "GAMEOFPILES1",
     "CHOCGM",
     "BOP3E",
-    "SINGLEOP2"
+    "SINGLEOP2",
+    "NOREAD"
   ],
   "history": [
     {
@@ -9628,6 +9631,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 21:35:04"
+    },
+    {
+      "code": "CV",
+      "name": "CV",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 23:40:32"
+    },
+    {
+      "code": "LEXOPAL",
+      "name": "Faded Palindromes",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 23:41:56"
     }
   ]
 }
