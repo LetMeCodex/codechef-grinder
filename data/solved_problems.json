@@ -1,5 +1,5 @@
 {
-  "total_solved": 1188,
+  "total_solved": 1191,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1188,7 +1188,10 @@
     "EATTWICE",
     "ABC7",
     "EGRANDR",
-    "BITOBYT"
+    "BITOBYT",
+    "DEVARRAY",
+    "DCE05",
+    "CUREX"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1247,7 +1250,9 @@
     "WATERMOVE",
     "PREP68",
     "GAMEOFPILES1",
-    "CHOCGM"
+    "CHOCGM",
+    "BOP3E",
+    "SINGLEOP2"
   ],
   "history": [
     {
@@ -9562,6 +9567,27 @@
       "status": "Accepted",
       "attempts": 2,
       "time": "2026-12-05 23:35:34"
+    },
+    {
+      "code": "DEVARRAY",
+      "name": "Devu and an Array",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 13:56:52"
+    },
+    {
+      "code": "DCE05",
+      "name": "Odd",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 14:01:21"
+    },
+    {
+      "code": "CUREX",
+      "name": "Currency Exchange",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 14:02:51"
     }
   ]
 }
