@@ -1,5 +1,5 @@
 {
-  "total_solved": 1193,
+  "total_solved": 1196,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1193,7 +1193,10 @@
     "DCE05",
     "CUREX",
     "TYPING",
-    "GENIUS"
+    "GENIUS",
+    "CHASE7",
+    "DAILY",
+    "UPDWPAL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9604,6 +9607,27 @@
       "status": "Accepted",
       "attempts": 3,
       "time": "2026-12-06 17:45:42"
+    },
+    {
+      "code": "CHASE7",
+      "name": "Chase Possible",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 21:31:29"
+    },
+    {
+      "code": "DAILY",
+      "name": "Daily Train",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 21:33:13"
+    },
+    {
+      "code": "UPDWPAL",
+      "name": "Up-Down Palindrome",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-06 21:35:04"
     }
   ]
 }
