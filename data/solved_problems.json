@@ -1,5 +1,5 @@
 {
-  "total_solved": 1198,
+  "total_solved": 1202,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1198,7 +1198,11 @@
     "DAILY",
     "UPDWPAL",
     "CV",
-    "LEXOPAL"
+    "LEXOPAL",
+    "SEPX",
+    "XENTASK",
+    "MAKEZERO",
+    "REDBLUE7"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1260,7 +1264,8 @@
     "CHOCGM",
     "BOP3E",
     "SINGLEOP2",
-    "NOREAD"
+    "NOREAD",
+    "SWPG"
   ],
   "history": [
     {
@@ -9645,6 +9650,34 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-06 23:41:56"
+    },
+    {
+      "code": "SEPX",
+      "name": "Separation",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-07 16:19:15"
+    },
+    {
+      "code": "XENTASK",
+      "name": "Xenny and Alternating Tasks",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 16:20:57"
+    },
+    {
+      "code": "MAKEZERO",
+      "name": "Make them Zero",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 16:22:56"
+    },
+    {
+      "code": "REDBLUE7",
+      "name": "Red and Blue Elements",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-07 16:28:28"
     }
   ]
 }
