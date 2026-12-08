@@ -1,5 +1,5 @@
 {
-  "total_solved": 1213,
+  "total_solved": 1215,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1213,7 +1213,9 @@
     "CHFNSWPS",
     "SUBSTADD",
     "EVENODDS",
-    "CHEFSTON"
+    "CHEFSTON",
+    "PPATTERN",
+    "COOLING"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1278,7 +1280,8 @@
     "NOREAD",
     "SWPG",
     "STRINGSHIFT",
-    "CHFIDEAL"
+    "CHFIDEAL",
+    "DIFFGCD"
   ],
   "history": [
     {
@@ -9768,6 +9771,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 15:58:03"
+    },
+    {
+      "code": "PPATTERN",
+      "name": "Print Pattern",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 21:13:33"
+    },
+    {
+      "code": "COOLING",
+      "name": "Cooling Pies",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 21:17:28"
     }
   ]
 }
