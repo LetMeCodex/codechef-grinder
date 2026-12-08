@@ -1,5 +1,5 @@
 {
-  "total_solved": 1205,
+  "total_solved": 1208,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1205,7 +1205,10 @@
     "REDBLUE7",
     "PROXYC",
     "BSEX02",
-    "MAKETRIANGLE"
+    "MAKETRIANGLE",
+    "UNITGCD",
+    "CHEALG",
+    "RIGHTRI"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9703,6 +9706,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-07 22:42:49"
+    },
+    {
+      "code": "UNITGCD",
+      "name": "Unit GCD",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-08 03:14:48"
+    },
+    {
+      "code": "CHEALG",
+      "name": "Check Algorithm",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 03:15:58"
+    },
+    {
+      "code": "RIGHTRI",
+      "name": "Chef and The Right Triangles",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 03:17:42"
     }
   ]
 }
