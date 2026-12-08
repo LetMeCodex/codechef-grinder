@@ -1,5 +1,5 @@
 {
-  "total_solved": 1211,
+  "total_solved": 1213,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1211,7 +1211,9 @@
     "RIGHTRI",
     "DIVKIDS",
     "CHFNSWPS",
-    "SUBSTADD"
+    "SUBSTADD",
+    "EVENODDS",
+    "CHEFSTON"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1275,7 +1277,8 @@
     "SINGLEOP2",
     "NOREAD",
     "SWPG",
-    "STRINGSHIFT"
+    "STRINGSHIFT",
+    "CHFIDEAL"
   ],
   "history": [
     {
@@ -9751,6 +9754,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 05:52:27"
+    },
+    {
+      "code": "EVENODDS",
+      "name": "Even the Odds",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 15:55:26"
+    },
+    {
+      "code": "CHEFSTON",
+      "name": "Chef and Stones",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 15:58:03"
     }
   ]
 }
