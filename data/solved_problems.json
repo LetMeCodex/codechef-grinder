@@ -1,5 +1,5 @@
 {
-  "total_solved": 1208,
+  "total_solved": 1211,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1208,7 +1208,10 @@
     "MAKETRIANGLE",
     "UNITGCD",
     "CHEALG",
-    "RIGHTRI"
+    "RIGHTRI",
+    "DIVKIDS",
+    "CHFNSWPS",
+    "SUBSTADD"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9727,6 +9730,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 03:17:42"
+    },
+    {
+      "code": "DIVKIDS",
+      "name": "DIividing Candies",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-08 05:49:29"
+    },
+    {
+      "code": "CHFNSWPS",
+      "name": "Chefina and Swaps",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 05:51:00"
+    },
+    {
+      "code": "SUBSTADD",
+      "name": "Chef and Subset Additions",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-08 05:52:27"
     }
   ]
 }
