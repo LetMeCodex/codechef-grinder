@@ -1,5 +1,5 @@
 {
-  "total_solved": 1215,
+  "total_solved": 1220,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1215,7 +1215,12 @@
     "EVENODDS",
     "CHEFSTON",
     "PPATTERN",
-    "COOLING"
+    "COOLING",
+    "ZCO12001",
+    "LCPESY",
+    "MINORMAX",
+    "SPALNUM",
+    "SUMPERM"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9785,6 +9790,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-08 21:17:28"
+    },
+    {
+      "code": "ZCO12001",
+      "name": "Matched Brackets",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-09 00:23:24"
+    },
+    {
+      "code": "LCPESY",
+      "name": "Longest Common Pattern",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:24:40"
+    },
+    {
+      "code": "MINORMAX",
+      "name": "Minimum or Maximum",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:26:31"
+    },
+    {
+      "code": "SPALNUM",
+      "name": "Sum of palindromic numbers",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:28:14"
+    },
+    {
+      "code": "SUMPERM",
+      "name": "Prefix Permutation",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 00:30:10"
     }
   ]
 }
