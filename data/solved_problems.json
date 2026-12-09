@@ -1,5 +1,5 @@
 {
-  "total_solved": 1225,
+  "total_solved": 1230,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1225,7 +1225,12 @@
     "HRDSEQ",
     "MAKE_AB_SAME",
     "ICPC16A",
-    "CENS20D"
+    "CENS20D",
+    "TRAFFICLIGHT",
+    "MUSEUMTICKET",
+    "WECREC",
+    "TIES",
+    "CHEFAPAR"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9865,6 +9870,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 03:00:39"
+    },
+    {
+      "code": "TRAFFICLIGHT",
+      "name": "Traffic Light",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-09 18:27:34"
+    },
+    {
+      "code": "MUSEUMTICKET",
+      "name": "Museum Tickets",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:30:43"
+    },
+    {
+      "code": "WECREC",
+      "name": "WEC-REC",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:31:51"
+    },
+    {
+      "code": "TIES",
+      "name": "Take it Easy",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:33:49"
+    },
+    {
+      "code": "CHEFAPAR",
+      "name": "Chef and His Apartment Dues",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 18:35:32"
     }
   ]
 }
