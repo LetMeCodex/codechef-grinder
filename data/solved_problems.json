@@ -1,5 +1,5 @@
 {
-  "total_solved": 1220,
+  "total_solved": 1225,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1220,7 +1220,12 @@
     "LCPESY",
     "MINORMAX",
     "SPALNUM",
-    "SUMPERM"
+    "SUMPERM",
+    "ALTTAB",
+    "HRDSEQ",
+    "MAKE_AB_SAME",
+    "ICPC16A",
+    "CENS20D"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9825,6 +9830,41 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 00:30:10"
+    },
+    {
+      "code": "ALTTAB",
+      "name": "Alt-Tab",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:55:34"
+    },
+    {
+      "code": "HRDSEQ",
+      "name": "Hard Sequence",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:57:04"
+    },
+    {
+      "code": "MAKE_AB_SAME",
+      "name": "Make A-B Same",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:57:57"
+    },
+    {
+      "code": "ICPC16A",
+      "name": "Help Lost Robot!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 02:59:27"
+    },
+    {
+      "code": "CENS20D",
+      "name": "Priya and AND",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-09 03:00:39"
     }
   ]
 }
