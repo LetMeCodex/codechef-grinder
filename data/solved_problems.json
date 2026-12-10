@@ -1,5 +1,5 @@
 {
-  "total_solved": 1233,
+  "total_solved": 1235,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1233,7 +1233,9 @@
     "CHEFAPAR",
     "WWALK",
     "FSTS",
-    "LOSTMAX"
+    "LOSTMAX",
+    "RRJOKE",
+    "SHOPS2"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -1299,7 +1301,9 @@
     "SWPG",
     "STRINGSHIFT",
     "CHFIDEAL",
-    "DIFFGCD"
+    "DIFFGCD",
+    "LARGESUB",
+    "EQBEND"
   ],
   "history": [
     {
@@ -9929,6 +9933,20 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 00:01:19"
+    },
+    {
+      "code": "RRJOKE",
+      "name": "Good Joke!",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 04:40:48"
+    },
+    {
+      "code": "SHOPS2",
+      "name": "Shopping 2",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 04:43:09"
     }
   ]
 }
