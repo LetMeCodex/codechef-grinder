@@ -1,5 +1,5 @@
 {
-  "total_solved": 1230,
+  "total_solved": 1233,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1230,7 +1230,10 @@
     "MUSEUMTICKET",
     "WECREC",
     "TIES",
-    "CHEFAPAR"
+    "CHEFAPAR",
+    "WWALK",
+    "FSTS",
+    "LOSTMAX"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9905,6 +9908,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-09 18:35:32"
+    },
+    {
+      "code": "WWALK",
+      "name": "Weird Walk",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-09 23:58:00"
+    },
+    {
+      "code": "FSTS",
+      "name": "One Down",
+      "status": "Accepted",
+      "attempts": 2,
+      "time": "2026-12-09 23:59:54"
+    },
+    {
+      "code": "LOSTMAX",
+      "name": "Find the Maximum Value",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 00:01:19"
     }
   ]
 }
