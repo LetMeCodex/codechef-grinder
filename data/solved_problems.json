@@ -1,5 +1,5 @@
 {
-  "total_solved": 1235,
+  "total_solved": 1238,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1235,7 +1235,10 @@
     "FSTS",
     "LOSTMAX",
     "RRJOKE",
-    "SHOPS2"
+    "SHOPS2",
+    "BAKECAKE3",
+    "UWUWU",
+    "EXACTKMOVES"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9947,6 +9950,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 04:43:09"
+    },
+    {
+      "code": "BAKECAKE3",
+      "name": "Chef Bakes Cake 3",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 07:08:47"
+    },
+    {
+      "code": "UWUWU",
+      "name": "Cute Substrings",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 07:09:52"
+    },
+    {
+      "code": "EXACTKMOVES",
+      "name": "Exactly K Moves",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 07:11:37"
     }
   ]
 }
