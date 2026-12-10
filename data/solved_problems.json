@@ -1,5 +1,5 @@
 {
-  "total_solved": 1238,
+  "total_solved": 1241,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1238,7 +1238,10 @@
     "SHOPS2",
     "BAKECAKE3",
     "UWUWU",
-    "EXACTKMOVES"
+    "EXACTKMOVES",
+    "SNCO",
+    "DIV2",
+    "SANTACHOC"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9971,6 +9974,27 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 07:11:37"
+    },
+    {
+      "code": "SNCO",
+      "name": "Equal Chocolates",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:13:24"
+    },
+    {
+      "code": "DIV2",
+      "name": "Dividing by 2",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:15:04"
+    },
+    {
+      "code": "SANTACHOC",
+      "name": "Santa and Chocolates",
+      "status": "Accepted",
+      "attempts": 1,
+      "time": "2026-12-10 20:16:47"
     }
   ]
 }
