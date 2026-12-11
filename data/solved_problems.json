@@ -1,5 +1,5 @@
 {
-  "total_solved": 1241,
+  "total_solved": 1242,
   "solved_codes": [
     "START01",
     "FLOW001",
@@ -1241,7 +1241,8 @@
     "EXACTKMOVES",
     "SNCO",
     "DIV2",
-    "SANTACHOC"
+    "SANTACHOC",
+    "MARBLECOLL"
   ],
   "failed_codes": [
     "CCLEARN",
@@ -9995,6 +9996,13 @@
       "status": "Accepted",
       "attempts": 1,
       "time": "2026-12-10 20:16:47"
+    },
+    {
+      "code": "MARBLECOLL",
+      "name": "Marble Collection",
+      "status": "Accepted",
+      "attempts": 3,
+      "time": "2026-12-11 02:27:06"
     }
   ]
 }
