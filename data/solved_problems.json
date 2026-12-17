@@ -1312,7 +1312,8 @@
     "CHFIDEAL",
     "DIFFGCD",
     "LARGESUB",
-    "EQBEND"
+    "EQBEND",
+    "PALINLIST"
   ],
   "history": [
     {
